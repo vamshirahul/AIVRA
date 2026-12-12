@@ -1,4 +1,135 @@
 # AIVRA
+
+### Decision support for M&A, post-merger integration and divestitures
+
+AIVRA is an MIT-licensed, AI-ready decision-support platform designed to help organizations and consulting teams navigate the complexity of mergers, acquisitions, divestitures and IT integration.
+
+M&A transactions require teams to understand overlapping application landscapes, evaluate technology integration options, identify potential cost synergies, manage transition service agreements (TSAs), and coordinate integration activities across multiple stakeholders.
+
+AIVRA brings these related activities into a unified workspace, with the objective of enabling more structured, transparent and evidence-informed transaction decisions.
+
+## Why AIVRA?
+
+AIVRA is designed around six business objectives:
+
+- **Improve transaction visibility:** Establish a shared view of buyer and target application landscapes, software licenses and transition services.
+- **Support integration decisions:** Provide a foundation for evaluating application retention, consolidation, migration and retirement options.
+- **Evaluate financial opportunities:** Support structured assessment of potential savings, transition costs and alternative scenarios.
+- **Manage transition services:** Track TSA commitments, ownership, milestones and source-reported risks.
+- **Improve execution planning:** Establish foundations for integration playbooks, activities, dependencies and milestones.
+- **Maintain decision transparency:** Preserve source evidence, assumptions, uncertainties and human review separately from AI-generated recommendations.
+
+## Who is AIVRA for?
+
+- M&A and divestiture advisory teams
+- Post-merger integration professionals
+- Management and technology consultants
+- Enterprise architects and CIO advisory teams
+- IT transformation and integration management offices
+- Corporate development and private equity operating teams
+- Researchers and developers building enterprise decision-support solutions
+
+## Current release: Public Preview
+
+AIVRA currently provides a locally runnable public preview using fictional buyer and target transaction data.
+
+Visitors can explore application inventories, map synthetic application data, review software license positions, manage synthetic TSA records and view available integration health metrics.
+
+The repository also contains protected and offline-tested foundations for AI-assisted application rationalization, license analysis, cost synergy estimation, scenario comparison, playbook generation and an M&A assistant.
+
+These advanced capabilities are not currently enabled for public use. Public AI inference is disabled, and unavailable results are explicitly identified rather than simulated.
+
+The public preview requires no sign-in, API key or external AI service.
+
+**Important:** AIVRA is under active development. It is intended for demonstration, evaluation and development using synthetic or test data. It is not a production transaction management system and should not be used with confidential deal information or relied upon for approved financial, legal or transaction decisions.
+
+### Available in the Public Preview
+
+| Module | Current functionality |
+| --- | --- |
+| Home | Shared synthetic transaction overview |
+| Data Mapper | Application inventories, CSV preview, manual column mapping and publication to the demo session |
+| License Optimizer | Read-only buyer and target software license inventories |
+| TSA Tracker | Create, edit, filter and export synthetic TSA records |
+| Integration Health | Application counts, TSA status metrics and module navigation |
+| Shared demo session | Browser-tab session data and sample data reset |
+
+### Protected or offline-tested capabilities
+
+The following engineering foundations exist in the repository but are not operational features of the ordinary public preview.
+
+| Module | Implemented foundation | Public availability |
+| --- | --- | --- |
+| Application Rationalization | AI analysis, recommendation review and exports | Readiness only |
+| License Optimizer | AI findings and provisional selection | Inventory only |
+| Cost Synergy Estimator | Financial calculations, assumptions and exports | Readiness only |
+| Scenario Modeling | Baseline and alternative comparison | Readiness only |
+| Playbook Generator | Generation, review and Markdown/JSON exports | Readiness only |
+| AI M&A Assistant | Context-aware questions, citations and conversation controls | Question preparation only |
+| Integration Health | Broader protected-result metrics | Partial functionality |
+
+A separate founder-only local-live Application Rationalization configuration is documented in the repository. It does not enable AI in the ordinary public preview.
+
+### Planned capabilities
+
+The seven existing sidebar features marked **Planned** are static placeholders, not operational features.
+
+## Quick Start — Explore AIVRA
+
+Try the AIVRA Public Preview locally using the included fictional M&A transaction dataset.
+
+No account, API key, environment variables or external AI services are required.
+
+### Prerequisites
+
+- Git
+- Node.js 24.22.1 or a newer release within major version 24
+- npm 11.19.1 (verified version)
+
+### 1. Clone and launch
+
+```sh
+git clone https://github.com/vamshirahul/AIVRA.git
+cd AIVRA
+npm ci
+npm run dev
+```
+
+Open http://localhost:3000 in your browser.
+
+### 2. Explore a fictional M&A transaction
+
+The included Northstar/Meridian dataset provides a synthetic buyer and target transaction environment.
+
+Start with the following workflow:
+
+1. **Home:** Understand the transaction overview.
+2. **Data Mapper:** Explore buyer and target application inventories.
+3. **License Optimizer:** Review software license positions and annual spend.
+4. **TSA Tracker:** Explore, create or update synthetic transition service records.
+5. **Integration Health:** Review available application and TSA metrics.
+6. **Reset:** Restore the original demonstration dataset.
+
+Application Rationalization, Cost Synergy, Scenario Modeling, Playbook Generator and the AI Assistant expose readiness or preparation interfaces. Their protected analysis capabilities are not enabled in the public preview.
+
+### 3. Validate the application
+
+Stop the development server and run:
+
+```sh
+npm run check:ci
+npm start
+```
+
+For detailed setup, troubleshooting, browser validation and engineering documentation, see the [Local development](#local-development) section below.
+
+Use synthetic or test data only. Do not enter confidential transaction information.
+
+---
+
+## Original technical documentation
+
+# AIVRA
 M&amp;A / Divestiture Activity Helper
 
 ## Local development

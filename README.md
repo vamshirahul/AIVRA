@@ -74,6 +74,42 @@ A separate founder-only local-live Application Rationalization configuration is 
 
 The seven existing sidebar features marked **Planned** are static placeholders, not operational features.
 
+## Public Preview — Screenshots
+
+Explore the public preview with the fictional Northstar/Meridian transaction. These screenshots use a consistent 1920 × 1080 browser viewport; protected AI capabilities remain unavailable.
+
+### Home dashboard
+
+Understand the example transaction at a glance, with buyer and target application counts, license positions and transition services in one workspace.
+
+![AIVRA Home showing the fictional Northstar and Meridian transaction overview](docs/screenshots/home-dashboard.png)
+
+### Data Mapper
+
+Review buyer and target application inventories to establish a shared starting point for integration discussions.
+
+![Data Mapper showing the synthetic buyer application inventory](docs/screenshots/data-mapper.png)
+
+### License Optimizer
+
+Review synthetic software license quantities, estimated usage and annual spend together. The public inventory is read-only; AI findings and savings recommendations are unavailable.
+
+![License Optimizer showing read-only synthetic license positions and annual spend](docs/screenshots/license-optimizer.png)
+
+### TSA Tracker
+
+Keep transition service ownership, dates and source-reported status visible to support handover planning.
+
+![TSA Tracker showing synthetic transition services, status filtering and ownership](docs/screenshots/tsa-tracker.png)
+
+### Integration Health
+
+See current application inventory counts and available TSA metrics, with protected results explicitly marked unavailable. These are illustrative source observations, not verified deal KPIs.
+
+![Integration Health showing application counts and unavailable protected analysis metrics](docs/screenshots/integration-health.png)
+
+For a short walkthrough of these five modules, use the [80-second manual demo recording script](docs/demo/public-preview-recording-script.md).
+
 ## Quick Start — Explore AIVRA
 
 Try the AIVRA Public Preview locally using the included fictional M&A transaction dataset.
